@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Botón Mágico</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f8ff;
+      font-family: sans-serif;
+    }
+
+    button {
+      padding: 20px 40px;
+      font-size: 1.5em;
+      border: none;
+      border-radius: 12px;
+      background-color: #ff69b4;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <button onclick="changeColor(this)">¡Cámbiame el color!</button>
+
+  <script>
+    function changeColor(btn) {
+      const randomColor = '#' + Math.floor(Math.random()*16777215).toString(16);
+      btn.style.backgroundColor = randomColor;
+    }
+  </script>
+</body>
+</html>
